@@ -1,0 +1,70 @@
+# ===========================
+# Java compiled output
+# ===========================
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+*.zip
+*.tar.gz
+*.rar
+
+# ===========================
+# Build output directories
+# ===========================
+bin/
+out/
+build/
+target/
+
+# ===========================
+# IDE - IntelliJ IDEA
+# ===========================
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# ===========================
+# IDE - Eclipse
+# ===========================
+.classpath
+.project
+.settings/
+*.launch
+
+# ===========================
+# IDE - VS Code
+# ===========================
+.vscode/
+
+# ===========================
+# IDE - NetBeans
+# ===========================
+nbproject/
+nbbuild/
+nbdist/
+.nb-gradle/
+
+# ===========================
+# OS-generated files
+# ===========================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ===========================
+# Logs and temp files
+# ===========================
+*.log
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
